@@ -1,1 +1,1 @@
-For any additional questions or feature request, get in touch in Discord (João Kalva#8616) or [Twitter](https://twitter.com/joaokalva) 
+For questions or feature requests, get in touch via Discord (João Kalva#8616) or [Twitter](https://twitter.com/joaokalva) 
