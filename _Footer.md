@@ -1,1 +1,1 @@
-Footer!
+You can reach me out in Discord `João Kalva#8616` or Twitter `https://twitter.com/joaokalva`
