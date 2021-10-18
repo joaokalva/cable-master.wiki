@@ -1,1 +1,1 @@
-You can reach me out in Discord (João Kalva#8616) or [Twitter](https://twitter.com/joaokalva) 
+For any additional questions or feature request you can get in touch in Discord (João Kalva#8616) or [Twitter](https://twitter.com/joaokalva) 
