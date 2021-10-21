@@ -5,7 +5,7 @@
 ![](https://i.imgur.com/9EWT63q.png)
 
 3. Under "Procedural Mesh", click "Create Static Mesh" <br>
-![](https://i.imgur.com/tYu24B3.png)
+![](https://i.imgur.com/tYu24B3.png?1)
 
 4. Select where you'd like to save and name it. <br>
 ![](https://i.imgur.com/oYf3Jrk.png?1)
