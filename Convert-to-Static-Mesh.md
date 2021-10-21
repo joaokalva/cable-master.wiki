@@ -1,5 +1,3 @@
-Converting to Static Mesh is easy. 
-
 1. Select the curve you want to convert. <br>
 ![](https://i.imgur.com/KNcIY9u.png)
 
@@ -11,3 +9,5 @@ Converting to Static Mesh is easy.
 
 4. Select where you'd like to save and name it. <br>
 ![](https://i.imgur.com/oYf3Jrk.png?1)
+
+Note: Wind doesn't affect the geometry when converting to Static Mesh.
