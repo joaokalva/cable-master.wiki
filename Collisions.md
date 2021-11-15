@@ -1,10 +1,9 @@
-### How to Generate Collisions
-1. Select the curve you want to add collisions to.<br><br>
-![](https://i.imgur.com/nX80YR6.png)<br>
+<p align="center"> 1. Select the Cable you want to add collisions to</p> 
+<p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Collisions/01.png" /> </p>
 
-2. Under "General", check **`Generate Collisions`**<br><br>
-![](https://i.imgur.com/Vk41QTC.png)<br>
+<p align="center"> 2. In the Details panel, check <b>Generate Collisions</b></p> 
+<p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Collisions/02.png" /> </p>
 
-**Note:** **`Generate Collisions`** create complex collisions which can be expensive depending on the amount of triangles the cable has.<br><br>
-If you want to use simple collisions you should first [Convert it to Static Mesh](https://github.com/joaokalva/cable-master/wiki/Convert-to-Static-Mesh).
+<p align="center"> <b>Note:</b> This method generates complex collisions, which could be expensive if you have a high triangle count.<br>
+If you want to use simple collisions you should first <a href="https://github.com/joaokalva/cable-master/wiki/Convert-to-Static-Mesh">Convert to Static Mesh</a></p> 
 
