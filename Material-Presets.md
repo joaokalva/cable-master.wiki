@@ -1,4 +1,4 @@
-<p align="center"> Cable Master comes with 7 material presets:</p> 
+<p align="center"> Cable Master ships with 7 material presets:</p> 
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/3e92a0f7f4a45d34efdccb06d51bd5c98395e45e/Gifs/Material/Presets.png" /> </p>
 
 <p align="center"> <h2 align="center"> Select Material Preset </h2> </p>
