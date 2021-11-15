@@ -1,2 +1,2 @@
 To report bugs or feature requests, please head over to https://github.com/joaokalva/cable-master/labels and create a new Issue.<br>
-Otherwise, if you'd rather have a talk with the developer, reach me out with the information below:
+Otherwise, if you'd rather have a talk feel free to reach me out!
