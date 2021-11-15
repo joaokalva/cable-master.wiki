@@ -1,3 +1,7 @@
+<p align="center"> You can find the Material Settings under <b>Material</b> when you select your object </p>
+<p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/07.png" /> </p>
+
+***
 
 <p align="center"> <h3 align="center"> 1. General Settings </h3> </p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/02.png" /> </p>
