@@ -107,5 +107,5 @@
 
 <hr>
 
-<p align="center"> <h4 align="center"> Additional Features </h4> </p>
+<p align="center"> <b> Additional Features </b> </p>
 <p align="center">On top of that you can also add Wind, Displacement, use Custom Materials or create Material Presets.</p>
