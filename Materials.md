@@ -1,21 +1,108 @@
-<p align="center"> Cable Master comes with 7 material presets:</p> 
-<p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/3e92a0f7f4a45d34efdccb06d51bd5c98395e45e/Gifs/Material/Presets.png" /> </p>
-<p align="center"> All presets are highly customizable. When you select the Cable, under <b>Material</b> you can find:</p> 
-<p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/01.png" /> </p>
-<p align="center"> <h3 align="center"> General Settings </h3> </p>
+
+<p align="center"> <h3 align="center"> 1. General Settings </h3> </p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/02.png" /> </p>
 
-<table style="margin-left:auto;margin-right:auto;">
+<table align="center">
   <tr>
     <th>Parameter</th>
     <th>Description</th>
+    <th>Default Value</th>
   </tr>
   <tr>
     <td>Tint</td>
-    <td>Color the material</td>
+    <td>Multiplies a color with the Base Color texture.</td>
+    <td>White (1.0, 1.0, 1.0)</td>
   </tr>
   <tr>
     <td>Roughness Strength</td>
-    <td>Increases Roughness. 0 = Shiny, 1 = Texture's roughness</td>
+    <td>How rough the surface should look.</td>
+    <td>1.0</td>
+  </tr>
+  <tr>
+    <td>Normal Strength</td>
+    <td>Normal Map Intensity. Negative values inverts the Green channel</td>
+    <td>1.0</td>
+  </tr>
+  <tr>
+    <td>Specular</td>
+    <td>Amount of reflections for non-metal materials (0 - 1).</td>
+    <td>0.5</td>
+  </tr>
+  <tr>
+    <td>Metalness</td>
+    <td>Multiplies the metallic texture.</td>
+    <td>1.0</td>
   </tr>
 </table>
+<p align="center"> <a href="https://docs.unrealengine.com/4.27/en-US/RenderingAndGraphics/Materials/PhysicallyBased/">Learn more about PBR parameters</a> </p>
+
+<p align="center"> <h3 align="center"> 2. Textures </h3> </p>
+<p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/03.png" /> </p>
+<table align="center">
+  <tr>
+    <th>Texture</th>
+    <th>Description</th>
+    <th>Compression</th>
+    <th>sRGB</th>
+  </tr>
+  <tr>
+    <td>Base Color</td>
+    <td>Albedo / Base Color / Diffuse texture.</td>
+    <td>Default</td>
+    <td>On</td>
+  </tr>
+  <tr>
+    <td>AO(R) / Roughness(G) / Metalness(B)</td>
+    <td>How rough the surface should look.</td>
+    <td>Masks</td>
+    <td>Off</td>
+  </tr>
+  <tr>
+    <td>Normal Map</td>
+    <td>Normal Map Texture</td>
+    <td>Normalmap</td>
+    <td>Off</td>
+  </tr>
+  <tr>
+    <td>Displacement Texture</td>
+    <td>Height texture used for <a href="https://github.com/joaokalva/cable-master/wiki/Displacement">displacement</a>.</td>
+    <td>Masks</td>
+    <td>Off</td>
+  </tr>
+</table>
+
+<p align="center"> <h3 align="center"> 3. Material UVs </h3> </p>
+<p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/04.png" /> </p>
+<p align="center"> Manipulates the UV inside the material, but the mesh UV is kept intact. </p>
+<table align="center">
+  <tr>
+    <th>Parameter</th>
+    <th>Description</th>
+    <th>Default Value</th>
+  </tr>
+  <tr>
+    <td>Tiling U</td>
+    <td>Tiles/Scales the texture in the X/U axis.</td>
+    <td>1.0</td>
+  </tr>
+  <tr>
+    <td>Tiling V</td>
+   <td>Tiles/Scales the texture in the X/U axis.</td>
+    <td>5.0</td>
+  </tr>
+  <tr>
+    <td>Offset U</td>
+    <td>Offsets the texture in the X/U axis.</td>
+    <td>0.0</td>
+  </tr>
+  <tr>
+    <td>Offset V</td>
+    <td>Offsets the texture in the Y/V axis.</td>
+    <td>0.0</td>
+  </tr>
+</table>
+
+***
+
+<p align="center"> <h3 align="center"> Additional Features </h3> </p>
+<p align="center">On top of that you can also add Wind, Displacement, use Custom Materials or create Material Presets.</p>
