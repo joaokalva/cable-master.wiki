@@ -17,7 +17,7 @@
 
 ## Curve Preview
 <p align="center"> Previews the curve shape.
-<br> Sometimes changing length and thickness can become laggy when triangle count is high. Turn on Curve Preview to iterate faster.</p> 
+<br> Changing length and thickness can become laggy when triangle count is high. Turn on Curve Preview to iterate faster.</p> 
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Basics/CurvePreview.gif" alt="animated" /> </p>
 
 ## Lock Point Locations 
