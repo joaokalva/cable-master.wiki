@@ -1,14 +1,10 @@
-### How to convert to Static Mesh
-1. Select the curve <br><br>
-![](https://i.imgur.com/KNcIY9u.png)<br>
+<p align="center"> 1. Select the Cable you want to convert</p> 
+<p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/ConvertToSM/01.png" /> </p>
 
-2. In the details panel, select **`Cable (Inherited)`**<br><br>
-![](https://i.imgur.com/9EWT63q.png)<br>
+<p align="center"> 2. In the Details panel, select <b>Cable</b> and click <b>Create Static Mesh</b> </p> 
+<p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/ConvertToSM/02.jpg" /> </p>
 
-3. Under "Procedural Mesh", click **`Create StaticMesh`**<br><br>
-![](https://i.imgur.com/tYu24B3.png?1)<br>
+<p align="center"> 3. Name and save it where you'd like </p> 
+<p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/ConvertToSM/03.png" /> </p>
 
-4. Select where you'd like to save and name it.<br><br>
-![](https://i.imgur.com/oYf3Jrk.png?1)<br>
-
-**Note:** Wind doesn't affect the geometry when converting to Static Mesh.
+<p align="center"> <b>Note:</b> Wind and Displacement don't affect the geometry when converting to Static Mesh. </p> 
