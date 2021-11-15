@@ -2,7 +2,7 @@
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/07.png" /> </p>
 <p align="center"> This section will cover the basics of the <b>Material</b> section. <br> Also check out Material Presets, Wind, Displacement, Custom Materials. </p>
 
-<p align="center"> <h3 align="center"> 1. General Settings </h3> </p>
+<p align="center"> <h2 align="center"> 1. General Settings </h2> </p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/02.png" /> </p>
 
 <table align="center">
@@ -39,7 +39,7 @@
 </table>
 <p align="center"> <a href="https://docs.unrealengine.com/4.27/en-US/RenderingAndGraphics/Materials/PhysicallyBased/">Learn more about PBR parameters</a> </p>
 
-<p align="center"> <h3 align="center"> 2. Textures </h3> </p>
+<p align="center"> <h2 align="center"> 2. Textures </h2> </p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/03.png" /> </p>
 <table align="center">
   <tr>
@@ -74,7 +74,7 @@
   </tr>
 </table>
 
-<p align="center"> <h3 align="center"> 3. Material UVs </h3> </p>
+<p align="center"> <h2 align="center"> 3. Material UVs </h2> </p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/04.png" /> </p>
 <p align="center"> Manipulates the UV inside the material, but the mesh UV is kept intact. </p>
 <table align="center">
@@ -105,7 +105,7 @@
   </tr>
 </table>
 
-***
+<hr>
 
 <p align="center"> <h3 align="center"> Additional Features </h3> </p>
 <p align="center">On top of that you can also add Wind, Displacement, use Custom Materials or create Material Presets.</p>
