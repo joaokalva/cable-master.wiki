@@ -1,0 +1,1 @@
+Note: for the Cable to collide with other cables, you have to Generate Collisions
