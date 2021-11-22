@@ -11,5 +11,5 @@
 <p align="center"> <img src="https://github.com/joaokalva/cable-master/blob/gh-pages/Gifs/Wind/WindMaskSize.gif" alt="animated" /> </p>
 
 ## Wind Time Offset
-<p align="center"> Offsets time. Useful for breaking repetition with multiple cables.</p> 
+<p align="center"> Offsets time. Useful for breaking synchronization with multiple cables.</p> 
 <p align="center"> <img src="https://github.com/joaokalva/cable-master/blob/gh-pages/Gifs/Wind/WindTimeOffset.gif" alt="animated" /> </p>
