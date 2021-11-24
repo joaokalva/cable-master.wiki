@@ -1,5 +1,5 @@
 <p align="center"> You can change UV in the <b>Mesh UV</b> or <b><a href="https://github.com/joaokalva/cable-master/wiki/Materials-Basics#-3-material-uvs-">Material UV</a></b>
-<p align="center"> The only difference is that <b>Mesh UV</b> will carry on the changes when you <a href="https://github.com/joaokalva/cable-master/wiki/Convert-to-Static-Mesh">Convert Cable to Static Mesh</a></p> 
+<p align="center"> The only difference is that <b>Mesh UV</b> will carry the changes when you <a href="https://github.com/joaokalva/cable-master/wiki/Convert-to-Static-Mesh"><b>Convert Cable to Static Mesh</b></a></p> 
 
 <p align="center"> <h2 align="center"> Mesh UV </h2> </p>
 
