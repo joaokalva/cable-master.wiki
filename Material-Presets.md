@@ -8,7 +8,7 @@
 <p align="center"> Once you select a material preset some parameters under the <b>Material</b> section will have changed. </p> <br>
 
 <p align="center"> <h2 align="center"> Create Your Own Preset </h2> </p>
-<p align="center"> In your Content Browser head over to CableMaster/Data</p>
+<p align="center"> In your Content Browser head over to <b>CableMaster/Data</b></p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Preset/01.png" /> </p>
 
 <p align="center"> Open EPresets by double cliking</p>
@@ -17,7 +17,7 @@
 <p align="center"> Click "New" on the top right and name your new Preset</p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Preset/03.png" /> </p>
 
-<p align="center"> Open **DT_Presets**</p>
+<p align="center"> Open <b>DT_Presets</b></p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Preset/04.png" /> </p>
 
 <p align="center"> Click "Add" on top</p>
@@ -26,7 +26,7 @@
 <p align="center"> Assign your Preset in "Preset Assign" and change the parameters as you'd like</p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Preset/06.png" /> </p>
  
-<p align="center"> Open **BP_CableMaster**</p>
+<p align="center"> Open <b>BP_CableMaster</b></p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Preset/07.png" /> </p>
 
 <p align="center"> Recompile the Blueprint</p>
