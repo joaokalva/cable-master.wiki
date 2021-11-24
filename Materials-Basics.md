@@ -1,6 +1,5 @@
-<p align="center"> You can find the Material Settings under <b>Material</b> when you select your Cable </p>
+<p align="center"> You can find the Material Settings under <b>Material</b> when you select your Cable.</p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/07.png" /> </p>
-<p align="center"> This section will cover the basics of the <b>Material</b> section. <br> Also check out Material Presets, Wind, Displacement, Custom Materials. </p>
 
 <p align="center"> <h2 align="center"> 1. General Settings </h2> </p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/02.png" /> </p>
@@ -105,7 +104,34 @@
   </tr>
 </table>
 
+<p align="center"> <h2 align="center"> 4. Other Settings </h2> </p>
+
+<table align="center">
+  <tr>
+    <th>Feature</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>Wind</td>
+    <td>Adds a Wind animation to the cable.</td>
+  </tr>
+  <tr>
+    <td>Tiling V</td>
+    <td>Tiles/Scales the texture in the X/U axis.</td>
+  </tr>
+  <tr>
+    <td>Offset U</td>
+    <td>Offsets the texture in the X/U axis.</td>
+  </tr>
+  <tr>
+    <td>Offset V</td>
+    <td>Offsets the texture in the Y/V axis.</td>
+  </tr>
+</table>
+
 <hr>
 
-<p align="center"> <b> Additional Features </b> </p>
-<p align="center">On top of that you can also add Wind, Displacement, use Custom Materials or create Material Presets.</p>
+<p align="center"> The workflow above makes use of <a href="https://github.com/joaokalva/cable-master/wiki/Material-Presets">Presets</a>.</p>
+<p align="center"> If you want materials that can be easily shared among other Cables, check out <a href="https://github.com/joaokalva/cable-master/wiki/Custom-Material">Custom Materials</a>.</p>
+
+
