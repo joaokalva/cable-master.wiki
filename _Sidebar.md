@@ -12,4 +12,5 @@
     * [Custom Materials](https://github.com/joaokalva/cable-master/wiki/Custom-Material)
 * [UV](https://github.com/joaokalva/cable-master/wiki/UV)
 * [Snap to Ground (Experimental)](https://github.com/joaokalva/cable-master/wiki/Snap-to-Ground-(Experimental))
+* [Report Bugs or Request Features](https://github.com/joaokalva/cable-master/wiki/Report-Bugs-or-Request-Features)
 * [Roadmap](https://github.com/joaokalva/cable-master/wiki)
