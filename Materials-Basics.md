@@ -2,7 +2,7 @@
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/07.png" /> </p>
 
 <p align="center"> <h2 align="center"> 1. General Settings </h2> </p>
-<p align="center"> General settings for experimenting with PBR values.</p>
+<p align="center"> General settings for experimenting with <a href="https://docs.unrealengine.com/4.27/en-US/RenderingAndGraphics/Materials/PhysicallyBased/">PBR values.</a> </p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/02.png" /> </p>
 
 <table align="center">
@@ -37,7 +37,6 @@
     <td>1.0</td>
   </tr>
 </table>
-<p align="center"> Learn more about <a href="https://docs.unrealengine.com/4.27/en-US/RenderingAndGraphics/Materials/PhysicallyBased/">PBR materials</a> </p>
 
 <p align="center"> <h2 align="center"> 2. Textures </h2> </p>
 <p align="center"> The textures for the Cable material. Make sure you have the right Texture Compression.</p>
