@@ -128,7 +128,7 @@
   </tr>
   <tr>
     <td><a href="https://github.com/joaokalva/cable-master/wiki/Custom-Material">Custom Material</a></td>
-    <td>Allows to use your own materials. Useful when you want to change parameters for multiple Cables at once.</td>
+    <td>Use your own materials. Useful when you want to change parameters for multiple Cables at once.</td>
   </tr>
 </table>
 
