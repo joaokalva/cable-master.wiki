@@ -68,7 +68,7 @@
   </tr>
   <tr>
     <td>Displacement Texture</td>
-    <td>Height texture used for <a href="https://github.com/joaokalva/cable-master/wiki/Displacement">displacement</a>.</td>
+    <td>Height texture used for <a href="https://github.com/joaokalva/cable-master/wiki/Displacement">Displacement</a>.</td>
     <td>Masks</td>
     <td>Off</td>
   </tr>
