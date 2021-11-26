@@ -2,6 +2,7 @@
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/07.png" /> </p>
 
 <p align="center"> <h2 align="center"> 1. General Settings </h2> </p>
+<p align="center"> General settings for experimenting with PBR values.</p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/02.png" /> </p>
 
 <table align="center">
@@ -36,9 +37,10 @@
     <td>1.0</td>
   </tr>
 </table>
-<p align="center"> <a href="https://docs.unrealengine.com/4.27/en-US/RenderingAndGraphics/Materials/PhysicallyBased/">Learn more about PBR parameters</a> </p>
+<p align="center"> Learn more about <a href="https://docs.unrealengine.com/4.27/en-US/RenderingAndGraphics/Materials/PhysicallyBased/">PBR materials</a> </p>
 
 <p align="center"> <h2 align="center"> 2. Textures </h2> </p>
+<p align="center"> The textures for the Cable material. Make sure you have the right Texture Compression.</p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/03.png" /> </p>
 <table align="center">
   <tr>
@@ -74,8 +76,9 @@
 </table>
 
 <p align="center"> <h2 align="center"> 3. Material UVs </h2> </p>
+<p align="center"> Changes the UV inside the material, but the mesh UV is kept intact. </p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/04.png" /> </p>
-<p align="center"> Manipulates the UV inside the material, but the mesh UV is kept intact. </p>
+
 <table align="center">
   <tr>
     <th>Parameter</th>
@@ -104,34 +107,30 @@
   </tr>
 </table>
 
-<p align="center"> <h2 align="center"> 4. Other Settings </h2> </p>
+<p align="center"> <h2 align="center"> 4. Other Features</h2> </p>
+<p align="center"> Dive into more material features. </p>
 
 <table align="center">
   <tr>
     <th>Feature</th>
-    <th>Description</th>
+    <th></th>
   </tr>
   <tr>
-    <td>Wind</td>
-    <td>Adds a Wind animation to the cable.</td>
+    <td><a href="https://github.com/joaokalva/cable-master/wiki/Material-Presets">Material Preset</a></td>
+    <td>Loads a set of parameters. Cable Master ships with 7 and you can add your own</td>
   </tr>
   <tr>
-    <td>Tiling V</td>
-    <td>Tiles/Scales the texture in the X/U axis.</td>
+    <td><a href="https://github.com/joaokalva/cable-master/wiki/Material-Wind">Wind</a></td>
+    <td>Adds a Wind sway animation to the Cable.</td>
   </tr>
   <tr>
-    <td>Offset U</td>
-    <td>Offsets the texture in the X/U axis.</td>
+    <td><a href="https://github.com/joaokalva/cable-master/wiki/Material-Displacement">Displacement</a></td>
+    <td>Adds a Displacement to the material.</td>
   </tr>
   <tr>
-    <td>Offset V</td>
-    <td>Offsets the texture in the Y/V axis.</td>
+    <td><a href="https://github.com/joaokalva/cable-master/wiki/Custom-Material">Custom Material</a></td>
+    <td>Allows to use your own materials. Useful when you want to change parameters for multiple Cables at once.</td>
   </tr>
 </table>
-
-<hr>
-
-<p align="center"> The workflow above makes use of <a href="https://github.com/joaokalva/cable-master/wiki/Material-Presets">Presets</a>.</p>
-<p align="center"> If you want materials that can be easily shared among other Cables, check out <a href="https://github.com/joaokalva/cable-master/wiki/Custom-Material">Custom Materials</a>.</p>
 
 
