@@ -2,8 +2,6 @@
 <br> The benefit of using Custom Material is that when you change parameters they apply for multiple Cables at once.</p>
 
 
-<p align="center"> <img src="https://github.com/joaokalva/cable-master/blob/gh-pages/Gifs/CustomMaterial/01.png" /> </p>
-
 
 <p align="center"> Check <b>Use Custom material</b> and Drag your material into the slot</p>
 <p align="center"> <img src="https://github.com/joaokalva/cable-master/blob/gh-pages/Gifs/CustomMaterial/02.png" /> </p>
