@@ -6,7 +6,7 @@
 * [Collisions](https://github.com/joaokalva/cable-master/wiki/Collisions)
 * [Material](https://github.com/joaokalva/cable-master/wiki/Materials-Basics)
     * [Basics](https://github.com/joaokalva/cable-master/wiki/Materials-Basics)
-    * [Wind](https://github.com/joaokalva/cable-master/wiki/Materials-Wind)
+    * [Wind](https://github.com/joaokalva/cable-master/wiki/Material-Wind)
     * [Displacement](https://github.com/joaokalva/cable-master/wiki/Materials-Displacement)
     * [Presets](https://github.com/joaokalva/cable-master/wiki/Materials-Presets)
     * [Custom Materials](https://github.com/joaokalva/cable-master/wiki/Custom-Material)
