@@ -7,7 +7,7 @@
 <p align="center"> <img src="https://github.com/joaokalva/cable-master/blob/gh-pages/Gifs/CustomMaterial/02.png" /> </p>
 
 
-<p align="center"> Now changing the parameters from the Cable Details panel won't affect the material, except for the <a href="https://github.com/joaokalva/cable-master/wiki/Material-Wind">Wind</a> if you want to use it in your material.</p>
+<p align="center"> ⚠️ Changing Material parameters won't affect the custom material, except for <a href="https://github.com/joaokalva/cable-master/wiki/Material-Wind">Wind</a> if you enable it ⚠️</p>
 
 <p align="center"><h2 align="center">Wind in your Custom Material</h2></p> 
 <p align="center">You can add the <a href="https://github.com/joaokalva/cable-master/wiki/Material-Wind">Wind</a> sway animation to your Custom Material. The benefit is that the Wind Direction is automatically given by the Blueprint.</p> 
