@@ -4,7 +4,7 @@
 * [Cable Basics](https://github.com/joaokalva/cable-master/wiki/Basics)
 * [Convert to Static Mesh](https://github.com/joaokalva/cable-master/wiki/Convert-to-Static-Mesh)
 * [Collisions](https://github.com/joaokalva/cable-master/wiki/Collisions)
-* [Material](https://github.com/joaokalva/cable-master/wiki/Material-Basics)
+* 💎 [Material](https://github.com/joaokalva/cable-master/wiki/Material-Basics)
     * [Basics](https://github.com/joaokalva/cable-master/wiki/Material-Basics)
     * [Wind](https://github.com/joaokalva/cable-master/wiki/Material-Wind)
     * [Displacement](https://github.com/joaokalva/cable-master/wiki/Material-Displacement)
