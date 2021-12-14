@@ -1,6 +1,6 @@
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Brand/Logo_Horizontal.png" />
 <a href="#">🔧 Installation</a> | <a href="#">🎬 Trailer</a> | <a href="#">⏯️ Video Tutorials</a> | <a href="#">🏛️ UE4 Marketplace Page</a></p> <br>
-<p align="center"><a href="https://github.com/joaokalva/cable-master/wiki#-features-">⭐ Features</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-contents-">📦 Contents</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-technical-details-">🔍 Technical Details</a></p> <br>
+<p align="center"><a href="https://github.com/joaokalva/cable-master/wiki#-features-">⭐ Features</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-contents">📦 Contents</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-technical-details">🔍 Technical Details</a></p> <br>
 
 
 
