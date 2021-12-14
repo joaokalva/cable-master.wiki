@@ -91,8 +91,8 @@
   </tr>
   <tr>
     <td>Tiling V</td>
-   <td>Tiles/Scales the texture in the X/U axis.</td>
-    <td>5.0</td>
+   <td>Tiles/Scales the texture in the Y/V axis.</td>
+    <td>1.0</td>
   </tr>
   <tr>
     <td>Offset U</td>
