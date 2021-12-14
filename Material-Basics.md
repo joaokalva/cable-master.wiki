@@ -75,7 +75,7 @@
 </table>
 
 <p align="center"> <h2 align="center"> 3. Material UVs </h2> </p>
-<p align="center"> Changes the UV inside the material, but the mesh UV is kept intact. </p>
+<p align="center"> Changes the UV inside the material, but <a href="https://github.com/joaokalva/cable-master/wiki/UV#-mesh-uv-">Mesh UV</a> is kept intact. </p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/04.png" /> </p>
 
 <table align="center">
