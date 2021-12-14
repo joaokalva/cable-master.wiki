@@ -22,9 +22,21 @@
 
 <p align="center"> <h2>📦 Contents</h2> </p>
 
+* **Blueprints:** 02
+* **Textures:** 28
+* **Master Materials:** 02
+* **Material Instances:** 07
+* **Material Functions:** 01
+
 <p align="center"> <h2>🔍 Technical Details</h2> </p>
 
-**Texture**: (atlased and packed in: Base Color/Height, Normal, Metallic/Roughness/Ambient Occlusion)
+**Texture Size**: 2048 x 2048 <br>
+**Texture Format**: .png <br>
+**Texture Packing**: 
+* **RGB:** Base Color<br>
+* **R:** Ambient Occlusion, G: Roughness, B: Metallic<br>
+* **RGB:** Normal Map<br>
+* **R:** Displacement/Height
 
 
 
