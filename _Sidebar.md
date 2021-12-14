@@ -1,4 +1,4 @@
-![](https://i.imgur.com/TVTakZU.png)
+![](https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Brand/Icon.png)
 * 🏠 [Home](https://github.com/joaokalva/cable-master/wiki)
 * [Basics](https://github.com/joaokalva/cable-master/wiki/Basics)
 * [Convert to Static Mesh](https://github.com/joaokalva/cable-master/wiki/Convert-to-Static-Mesh)
