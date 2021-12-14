@@ -122,10 +122,6 @@
     <th></th>
   </tr>
   <tr>
-    <td><a href="https://github.com/joaokalva/cable-master/wiki/Material-Presets">Material Preset</a></td>
-    <td>Loads a set of parameters. Cable Master ships with 7 and you can add your own</td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/joaokalva/cable-master/wiki/Material-Wind">Wind</a></td>
     <td>Adds a Wind sway animation to the Cable.</td>
   </tr>
