@@ -5,7 +5,7 @@
 <p align="center"> Select a material preset from the dropdown. </p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/01.png" /> </p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/3e92a0f7f4a45d34efdccb06d51bd5c98395e45e/Gifs/Material/Presets.png" /> </p>
-<p align="center"> Cable Master comes with 7 material presets. You can also <a href="https://github.com/joaokalva/cable-master/wiki/Material-Presets#-create-your-own-preset-">make your own presets</a></p> <br>
+<p align="center"> Cable Master comes with 7 material presets. You can also <a href="https://github.com/joaokalva/cable-master/wiki/Material-Presets#-create-your-own-preset-">make your own Material Presets</a></p> <br>
 
 
 <p align="center"> <h2 align="center"> 2. General Settings </h2> </p>
