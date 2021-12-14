@@ -6,11 +6,7 @@
 
 <p align="center"><img src="https://github.com/joaokalva/cable-master/blob/gh-pages/Gifs/Intro.gif?raw=true"></p>
 
-<p align="center"><a href="https://github.com/joaokalva/cable-master/wiki#-features-">⭐ Features</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-contents">📦 Contents</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-technical-details">🔍 Technical Details</a></p> <br>
-
-
-
-
+<p align="center"><a href="https://github.com/joaokalva/cable-master/wiki#-features-">⭐ Features</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-contents">📦 Contents</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-technical-details">🔍 Technical Details</a></p>
 
 <p align="center"> <h2>⭐ Features </h2> </p>
 
