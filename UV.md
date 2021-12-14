@@ -12,19 +12,24 @@
   </tr>
   <tr>
     <td>Auto Increase U tiling</td>
-    <td><p align="center">Tiles/Scales the texture according to Cable Thickness. Off by default because sometimes it can break seamless texture repetition.
+    <td><p align="center">Tiles/Scales the texture vertically according to Cable Thickness. Off by default because sometimes it can break seamless texture repetition.
     <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/UV/02.gif"></td></p>
     <td>Off</td>
   </tr>
   <tr>
     <td>Auto Increase V tiling</td>
-    <td><p align="center">Tiles/Scales the texture according to Cable Length, keeping the texture the same ratio when dragging it out.
+    <td><p align="center">Tiles/Scales the texture horizontally according to Cable Length, keeping the texture the same ratio when dragging it out.
     <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/UV/01.gif"></p></td>
     <td>On</td>
   </tr>
   <tr>
-    <td>Tiling V</td>
+    <td>Tiling U</td>
    <td>Tiles/Scales the texture in the X/U axis.</td>
+    <td>1.0</td>
+  </tr>
+  <tr>
+    <td>Tiling V</td>
+   <td>Tiles/Scales the texture in the Y/V axis.</td>
     <td>1.0</td>
   </tr>
   <tr>
