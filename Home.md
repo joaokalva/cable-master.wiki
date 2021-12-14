@@ -5,9 +5,9 @@
 
 <p align="center"> <h2>⭐ Features </h2> </p>
 
-* Fully procedural cable generation 
+* Fully procedural cable generation using real-life physics (Catenary)
 * Parameters for geometry resolution
-* Highly performant, calculations happen only once.
+* Highly performant, calculations happen only once in the Editor.
 * Materials can be customized from the Details panel
 * Customizable material and mesh UV
 * Auto increment UV to preserve texture aspect ratio
@@ -18,7 +18,7 @@
 * Generate Collisions
 * Convert to Static Mesh
 * Snap Cable to Ground (Experimental)
-* Commented and organized Blueprint
+* Fully commented and organized blueprint and materials.
 
 <p align="center"> <h2>📦 Contents</h2> </p>
 
@@ -27,18 +27,25 @@
 * **Master Materials:** 02
 * **Material Instances:** 07
 * **Material Functions:** 01
+* **Icons** (used by Blueprint): 05
+* **Structures** (used by Blueprint): 01
+* **Enums** (used by Blueprint): 01
+* **Data Tables** (used by Blueprint): 01
 
 <p align="center"> <h2>🔍 Technical Details</h2> </p>
 
-**Texture Size**: 2048 x 2048 <br>
-**Texture Format**: .png <br>
-**Texture Packing**: 
-* **RGB:** Base Color<br>
-* **R:** Ambient Occlusion, G: Roughness, B: Metallic<br>
-* **RGB:** Normal Map<br>
-* **R:** Displacement/Height
-
-
-
-
-<p align="center">  </p>
+* **Collision**: Complex collision when using the Blueprint, but can use simple or custom collisions when [converted to Static Mesh](https://github.com/joaokalva/cable-master/wiki/Convert-to-Static-Mesh)
+* **Triangles**: Dynamic tris count according to [Cable parameters](https://github.com/joaokalva/cable-master/wiki/Cable-Basics)
+* **Vertex Colors**: Linear gradient from end points to middle point on Red channel
+* **Texture Size**: 2048 x 2048 <br>
+* **Texture Format**: .png <br>
+* **Texture Packing**: 
+    * **RGB:** Diffuse / Base Color<br>
+    * **R:** Ambient Occlusion, G: Roughness, B: Metallic<br>
+    * **RGB:** Normal Map<br>
+    * **R:** Displacement/Height
+* **Performance**: 
+    * Calculations to generate curve and procedural mesh run only once in the Editor. After that it has practically the same cost as a Static Mesh
+    * [Wind animations](https://github.com/joaokalva/cable-master/wiki/Material-Wind) occurs in the materials' World Position Offset which is very cheap
+    * Cables can be [converted to Static Mesh](https://github.com/joaokalva/cable-master/wiki/Convert-to-Static-Mesh)
+* **Size on Disk**: 150 MB (146 MB are textures)
