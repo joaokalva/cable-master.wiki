@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Brand/Icon.png)
 * 🏠 [Home](https://github.com/joaokalva/cable-master/wiki)
-* [Basics](https://github.com/joaokalva/cable-master/wiki/Basics)
+* [Basics](https://github.com/joaokalva/cable-master/wiki/Cable-Basics)
 * [Convert to Static Mesh](https://github.com/joaokalva/cable-master/wiki/Convert-to-Static-Mesh)
 * [Collisions](https://github.com/joaokalva/cable-master/wiki/Collisions)
 * [Material](https://github.com/joaokalva/cable-master/wiki/Material-Basics)
