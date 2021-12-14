@@ -20,6 +20,8 @@
 * Snap Cable to Ground (Experimental)
 * Fully commented and organized blueprint and materials.
 
+> [⬆️ Back to top](https://github.com/joaokalva/cable-master/wiki#wiki-wrapper)
+
 <p align="center"> <h2>📦 Contents</h2> </p>
 
 * **Blueprints:** 02
@@ -31,6 +33,8 @@
 * **Structures** (used by Blueprint): 01
 * **Enums** (used by Blueprint): 01
 * **Data Tables** (used by Blueprint): 01
+
+> [⬆️ Back to top](https://github.com/joaokalva/cable-master/wiki#wiki-wrapper)
 
 <p align="center"> <h2>🔍 Technical Details</h2> </p>
 
@@ -48,4 +52,6 @@
     * Calculations to generate curve and procedural mesh run only once in the Editor. After that it has practically the same cost as a Static Mesh
     * [Wind animations](https://github.com/joaokalva/cable-master/wiki/Material-Wind) occurs in the materials' World Position Offset which is very cheap
     * Cables can be [converted to Static Mesh](https://github.com/joaokalva/cable-master/wiki/Convert-to-Static-Mesh)
-* **Size on Disk**: 150 MB (146 MB are textures)
+* **Size on Disk**: 150 MB (146 MB from textures)
+
+> [⬆️ Back to top](https://github.com/joaokalva/cable-master/wiki#wiki-wrapper)
