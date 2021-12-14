@@ -1,7 +1,14 @@
-<p align="center"> You can find the Material Settings under <b>Material</b> when you select your Cable.</p>
+<p align="center"> You can find the Material settings under <b>Material</b> when selecting your Cable.</p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/07.png" /> </p>
 
-<p align="center"> <h2 align="center"> 1. General Settings </h2> </p>
+<p align="center"> <h2 align="center"> 1. Material Preset </h2> </p>
+<p align="center"> Select a material preset from the dropdown. </p>
+<p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/01.png" /> </p>
+<p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/3e92a0f7f4a45d34efdccb06d51bd5c98395e45e/Gifs/Material/Presets.png" /> </p>
+<p align="center"> Cable Master comes with 7 material presets. You can also <a href="https://github.com/joaokalva/cable-master/wiki/Material-Presets#-create-your-own-preset-">make your own presets</a></p> <br>
+
+
+<p align="center"> <h2 align="center"> 2. General Settings </h2> </p>
 <p align="center"> General settings for experimenting with <a href="https://docs.unrealengine.com/4.27/en-US/RenderingAndGraphics/Materials/PhysicallyBased/">PBR values.</a> </p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/02.png" /> </p>
 
@@ -38,7 +45,7 @@
   </tr>
 </table>
 
-<p align="center"> <h2 align="center"> 2. Textures </h2> </p>
+<p align="center"> <h2 align="center"> 3. Textures </h2> </p>
 <p align="center"> The textures for the Cable material. Make sure you have the right Texture Compression.</p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/03.png" /> </p>
 <table align="center">
@@ -74,7 +81,7 @@
   </tr>
 </table>
 
-<p align="center"> <h2 align="center"> 3. Material UVs </h2> </p>
+<p align="center"> <h2 align="center"> 4. Material UVs </h2> </p>
 <p align="center"> Changes the UV inside the material, but <a href="https://github.com/joaokalva/cable-master/wiki/UV#-mesh-uv-">Mesh UV</a> is kept intact. </p>
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/Material/04.png" /> </p>
 
@@ -106,7 +113,7 @@
   </tr>
 </table>
 
-<p align="center"> <h2 align="center"> 4. Other Features</h2> </p>
+<p align="center"> <h2 align="center"> 5. Other Features</h2> </p>
 <p align="center"> Dive into more material features. </p>
 
 <table align="center">
