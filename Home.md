@@ -1,14 +1,19 @@
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Brand/Logo_Horizontal.png" />
+<p align="center"><a href="#">🔧 Installation</a> | <a href="#">🎬 Trailer</a> | <a href="#">⏯️ Video Tutorials</a> | <a href="#">🏛️ UE4 Marketplace Page</a></p> <br>
 <p align="center">Cable Master is a drag and drop tool for UE4 to quickly make procedural cables, wires and ropes.</p>
 
-<p align="center"><a href="#">🔧 Installation</a> | <a href="#">🎬 Trailer</a> | <a href="#">⏯️ Video Tutorials</a> | <a href="#">🏛️ UE4 Marketplace Page</a></p> <br>
 
-
-
-
-<p align="center"><img src="https://github.com/joaokalva/cable-master/blob/gh-pages/Gifs/Intro.gif?raw=true"></p>
 
 <p align="center"><a href="https://github.com/joaokalva/cable-master/wiki#-features-">⭐ Features</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-contents">📦 Contents</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-technical-details">🔍 Technical Details</a></p>
+
+
+<p align="center"><img src="https://github.com/joaokalva/cable-master/blob/gh-pages/Gifs/Homepage/01.gif"></p>
+<p align="center">Environment by Acky Akharadet Ekchanok. <a href='https://www.artstation.com/ackye'>Check out his work</a> </p>
+
+<p align="center"><img src="https://github.com/joaokalva/cable-master/blob/gh-pages/Gifs/Homepage/02.gif"></p>
+<p align="center">Environment by Andrew Svanberg Hamilton. <a href='https://www.artstation.com/andrewhamilton'>Check out his work</a> </p>
+
+
 
 <p align="center"> <h2>⭐ Features </h2> </p>
 
