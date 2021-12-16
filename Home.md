@@ -18,9 +18,10 @@
 
 <p align="center"> <h2>⭐ Features </h2> </p>
 
+* Drag and Drop
 * Fully procedural cable generation using real-life physics (Catenary)
 * Parameters for geometry resolution
-* Highly performant, calculations happen only once in the Editor.
+* Highly performant, calculations happen only once in the Editor
 * Materials can be customized from the Details panel
 * Customizable material and mesh UV
 * Auto increment UV to preserve texture aspect ratio
