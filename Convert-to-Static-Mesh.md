@@ -7,5 +7,11 @@
 <p align="center"> 3. Name and save it where you'd like </p> 
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/ConvertToSM/03.png" /> </p>
 
+<p align="center"> 4. Select your newly saved Static Mesh in the Content Browser</p> 
+<p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/ConvertToSM/04.png" /> </p>
+
+<p align="center"> 3. Name and save it where you'd like </p> 
+<p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Gifs/ConvertToSM/05.png" /> </p>
+
 <p align="center"> <b>Note:</b> <a href="https://github.com/joaokalva/cable-master/wiki/Material-Wind">Wind</a>, <a href="https://github.com/joaokalva/cable-master/wiki/Material-Displacement">Displacement</a> or <a href="https://github.com/joaokalva/cable-master/wiki/Materials-Basics#-3-material-uvs-">Material UV</a> don't affect the geometry when converting to Static Mesh. </p>
 <p align="center"> The only thing that does affect the mesh when converting is <a href="https://github.com/joaokalva/cable-master/wiki/UV#-mesh-uv-">Mesh UV </p>  
