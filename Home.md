@@ -8,13 +8,13 @@
 
 
 <p align="center"><img src="https://github.com/joaokalva/cable-master/blob/gh-pages/Gifs/Homepage/05.gif"></p>
-<p align="center">Environment by Acky Akharadet Ekchanok. <a href='https://www.artstation.com/ackye'>Check out his work</a> </p>
+<p align="center">Environment made by Acky Akharadet Ekchanok. <a href='https://www.artstation.com/ackye'>Check out his work</a> </p>
 
 <p align="center"><img src="https://github.com/joaokalva/cable-master/blob/gh-pages/Gifs/Homepage/02.gif"></p>
-<p align="center">Environment by Andrew Svanberg Hamilton. <a href='https://www.artstation.com/andrewhamilton'>Check out his work</a> </p>
+<p align="center">Environment made by Andrew Svanberg Hamilton. <a href='https://www.artstation.com/andrewhamilton'>Check out his work</a> </p>
 
 <p align="center"><img src="https://github.com/joaokalva/cable-master/blob/gh-pages/Gifs/Homepage/04.gif"></p>
-<p align="center">Environment by Eric Richardson. <a href='https://www.artstation.com/fikapausr'>Check out his work</a> </p>
+<p align="center">Environment made by Eric Richardson. <a href='https://www.artstation.com/fikapausr'>Check out his work</a> </p>
 
 <p align="center"> <h2>⭐ Features </h2> </p>
 
