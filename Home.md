@@ -2,7 +2,7 @@
 <p align="center"><a href="#"><a href="#">🎬 Trailer</a> | <a href="#">⏯️ Video Tutorials</a> | <a href="#">🏛️ UE4 Marketplace</a></p> <br>
 <p align="center">Cable Master is a drag and drop tool for UE4 to quickly make procedural cables, wires and ropes intuitively.</p>
 
-<p align="center"><a href="https://github.com/joaokalva/cable-master/wiki#-showcase-">🏆 Showcase | ⭐ Features</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-contents">📦 Contents</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-technical-details">🔍 Technical Details</a></p>
+<p align="center"><a href="https://github.com/joaokalva/cable-master/wiki#-showcase-">🏆 Showcase</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-features-">⭐ Features</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-contents">📦 Contents</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-technical-details">🔍 Technical Details</a></p>
 
 <p align="center"> <h2>🏆 Showcase </h2> </p>
 
