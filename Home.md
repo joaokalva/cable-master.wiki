@@ -13,6 +13,9 @@
 <p align="center"><img src="https://github.com/joaokalva/cable-master/blob/gh-pages/Gifs/Homepage/02.gif"></p>
 <p align="center">Environment made by Andrew Svanberg Hamilton. <a href='https://www.artstation.com/andrewhamilton'>Check out his work</a> </p>
 
+<p align="center"><img src="https://github.com/joaokalva/cable-master/blob/gh-pages/Gifs/Homepage/06.gif"></p>
+<p align="center">Environment made by Acky Akharadet Ekchanok. <a href='https://www.artstation.com/claracox'>Check out his work</a> </p>
+
 <p align="center"><img src="https://github.com/joaokalva/cable-master/blob/gh-pages/Gifs/Homepage/04.gif"></p>
 <p align="center">Environment made by Eric Richardson. <a href='https://www.artstation.com/fikapausr'>Check out his work</a> </p>
 
@@ -69,3 +72,8 @@
 * **Size on Disk**: 150 MB (146 MB from textures)
 
 > [⬆️ Back to top](https://github.com/joaokalva/cable-master/wiki#wiki-wrapper)
+
+Huge thanks for all my classmates for playtesting and using their environments. Check out their work:
+Acky: 
+Clara: 
+Eric: 
