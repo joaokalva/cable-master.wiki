@@ -3,6 +3,8 @@
 <p align="center">Cable Master is a drag and drop tool to quickly make procedural cables, wires and ropes using real-life physics<br>
 <b>without having to leave Unreal Engine.</b></p>
 
+<p align="center"><img src="https://github.com/joaokalva/cable-master/blob/gh-pages/Gifs/Homepage/Timelapse.gif"></p>
+
 <p align="center">Nearly everything can be customized and was designed to be quick and user-friendly. You can load up one of 7 material presets with one click, create your own, or use your own material. There's also Wind animation support for your own materials.</p>
 
 <h3 align="center">What makes Cable Master different from other tools?</h3>
@@ -33,10 +35,10 @@
 * Fully procedural cable generation using real-life physics (Catenary)
 * Parameters for geometry resolution
 * Highly performant, calculations happen only once in the Editor
+* 7 one-click PBR Material presets 
 * Materials can be customized from the Details panel
 * Customizable material and mesh UV
 * Auto increment UV to preserve texture aspect ratio
-* Change materials in one click with presets
 * Wind animation out of the box
 * Easy wind animation in your own materials
 * Stats and warning system
@@ -80,8 +82,10 @@
 * **Size on Disk**: 150 MB (146 MB from textures)
 
 > [⬆️ Back to top](https://github.com/joaokalva/cable-master/wiki#wiki-wrapper)
+<br>
+Enormous thanks for my classmates and friends for their feedback, playtesting and letting me showcase their work ♥<br><br>
 
-Huge thanks for all my classmates for playtesting and using their environments. Check out their work:
-Acky: 
-Clara: 
-Eric: 
+* <b>Rural Australia</b> by <a href="https://www.artstation.com/andrewhamilton">Andrew Svanberg Hamilton</a><br>
+* <b>City Environment</b> by <a href="https://www.artstation.com/ackye">Acky Akharadet Ekchanok</a><br>
+* <b>Mountain Environment</b> by <a href="https://www.artstation.com/claracox">Clara Cox</a><br>
+* <b>Fishing Camp</b> by <a href="https://www.artstation.com/fikapausr">Eric Richardson</a><br>
