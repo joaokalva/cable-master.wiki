@@ -5,13 +5,13 @@
 
 <p align="center"><img src="https://github.com/joaokalva/cable-master/blob/gh-pages/Gifs/Homepage/Timelapse.gif"></p>
 
+<p align="center"><a href="https://github.com/joaokalva/cable-master/wiki#-showcase-">🏆 Showcase</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-features-">⭐ Features</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-contents">📦 Contents</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-technical-details">🔍 Technical Details</a></p>
+
 <p align="center">Nearly everything can be customized and was designed to be quick and user-friendly. You can load up one of 7 material presets with one click, create your own, or use your own material. There's also Wind animation support for your own materials.</p>
 
 <h3 align="center">What makes Cable Master different from other tools?</h3>
 
 <p align="center">Cable Master is not only about placing actors, it also covers the full workflow from modeling to UV, material and wind animation all done inside UE4 with few amount of steps. </p>
-
-<p align="center"><a href="https://github.com/joaokalva/cable-master/wiki#-showcase-">🏆 Showcase</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-features-">⭐ Features</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-contents">📦 Contents</a> | <a href="https://github.com/joaokalva/cable-master/wiki#-technical-details">🔍 Technical Details</a></p>
 
 <p align="center"> <h2>🏆 Showcase </h2> </p>
 
