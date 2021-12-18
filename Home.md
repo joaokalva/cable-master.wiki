@@ -1,6 +1,7 @@
 <p align="center"> <img src="https://raw.githubusercontent.com/joaokalva/cable-master/gh-pages/Brand/Logo_Horizontal.png" />
 <p align="center"><a href="https://www.youtube.com/watch?v=G5ptLuFhAHQ&list=PLK2t6oqCpfN0BKdieNRhUfmiWsWY2FvY3&index=1&ab_channel=Jo%C3%A3oKalva">🎬 Trailer</a> | <a href="https://www.youtube.com/playlist?list=PLK2t6oqCpfN0BKdieNRhUfmiWsWY2FvY3">⏯️ Video Tutorials</a> | <a href="#">🏛️ UE4 Marketplace</a></p> <br>
-<p align="center">Cable Master is a drag and drop tool to quickly make procedural cables, wires and ropes using real-life physics <b>without having to leave Unreal Engine.</b></p>
+<p align="center">Cable Master is a drag and drop tool to quickly make procedural cables, wires and ropes using real-life physics<br>
+<b>without having to leave Unreal Engine.</b></p>
 
 <p align="center">Nearly everything can be customized and was designed to be quick and user-friendly. You can load up one of 7 material presets with one click, create your own, or use your own material. There's also Wind animation support for your own materials.</p>
 
